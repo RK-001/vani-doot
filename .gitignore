@@ -22,7 +22,8 @@
 
 # misc
 .DS_Store
-*.pem
+Thumbs.db
+desktop.ini
 
 # debug
 npm-debug.log*
@@ -30,8 +31,21 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# secrets: env files (only the empty template is committed)
 .env*
+*.env
+!.env.example
+
+# secrets: keys, certificates and credential files
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*.json
+*service-account*.json
+secrets/
 
 # vercel
 .vercel
@@ -39,3 +53,21 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local server logs
+*.log
+*.err
+
+# test and browser-automation output
+/test-results/
+/playwright-report/
+.playwright-mcp/
+.eslintcache
+
+# editors
+.vscode/
+.idea/
+*.swp
+
+# Local Netlify folder
+.netlify

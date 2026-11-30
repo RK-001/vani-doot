@@ -1,69 +1,28 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+import Link from "next/link";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>
-            To get started, edit the{" "}
-            <code className={styles.code}>page.tsx</code> file.
-          </h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <section>
+      <h1>Vani-Doot</h1>
+      <p className="lead">
+        Lost in an unfamiliar halt village? Ask in your own language and hear the latest camp or toilet information,
+        confirmed by your Dindi leader or a volunteer.
+      </p>
+      <div className="tiles">
+        <Link href="/pilgrim" className="tile"><strong>I am a pilgrim</strong><span>Find my Dindi or a toilet</span></Link>
+        <Link href="/leader" className="tile"><strong>I am a Dindi leader</strong><span>Post where we have camped</span></Link>
+        <Link href="/volunteer" className="tile"><strong>I am a volunteer</strong><span>Report toilet conditions</span></Link>
+        <Link href="/operator" className="tile subtle"><strong>Demo operator</strong><span>Reset data, test expiry</span></Link>
+      </div>
+      <div className="card">
+        <h2>How it works</h2>
+        <ol>
+          <li>The leader or volunteer <strong>speaks</strong> (using Wispr Flow) and an AI proposes the details.</li>
+          <li>They <strong>check and confirm</strong>. Only confirmed information is ever shown to pilgrims.</li>
+          <li>A pilgrim <strong>asks</strong> by voice or typing and hears the answer with who confirmed it and when.</li>
+          <li>Information expires after 1 hour. If nothing is known, we say so and point to a human help point.</li>
+        </ol>
+      </div>
+    </section>
   );
 }
