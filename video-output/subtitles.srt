@@ -1,0 +1,139 @@
+1
+00:00:00,450 --> 00:00:03,209
+During the Wari, a pilgrim may know their
+
+2
+00:00:03,209 --> 00:00:06,102
+Dindi number but not today's camp landmark.
+
+3
+00:00:06,102 --> 00:00:09,803
+Vani-Doot turns a leader's update into a spoken answer.
+
+4
+00:00:12,700 --> 00:00:16,569
+The leader enters a Marathi update for Dindi forty-seven.
+
+5
+00:00:19,400 --> 00:00:22,559
+Sarvam proposes fields in four languages.
+
+6
+00:00:22,559 --> 00:00:26,103
+The original message stays visible for review.
+
+7
+00:00:26,400 --> 00:00:29,100
+Marathi input: Dindi 47 has stopped at the Vitthal temple,
+
+8
+00:00:29,100 --> 00:00:32,000
+behind the ST stand, until six in the evening.
+
+9
+00:00:32,200 --> 00:00:33,658
+Vitthal temple.
+
+10
+00:00:33,658 --> 00:00:35,602
+Behind the ST stand.
+
+11
+00:00:35,602 --> 00:00:36,865
+Until six pm.
+
+12
+00:00:36,865 --> 00:00:41,433
+The leader checks each field before confirming.
+
+13
+00:00:48,500 --> 00:00:51,294
+Only the reviewed update is published.
+
+14
+00:00:55,800 --> 00:01:00,724
+A pilgrim asks, where is Dindi forty-seven, in Kannada.
+
+15
+00:01:04,300 --> 00:01:07,800
+The published fields fill a fixed sentence template.
+
+16
+00:01:07,800 --> 00:01:12,243
+Listen for the landmark, directions, timing, and who confirmed it.
+
+17
+00:01:16,252 --> 00:01:19,352
+[Website audio - Kannada] Dindi 47 is now at the Vitthal temple.
+
+18
+00:01:19,352 --> 00:01:21,252
+Behind the ST stand.
+
+19
+00:01:21,252 --> 00:01:23,252
+Timing: Until six in the evening.
+
+20
+00:01:23,252 --> 00:01:26,828
+Confirmed by Ramesh Patil, just now.
+
+21
+00:01:28,400 --> 00:01:31,879
+The answer includes the confirmer and update age.
+
+22
+00:01:33,500 --> 00:01:38,409
+A volunteer reports dirty toilets, no water, and no door latch.
+
+23
+00:01:41,200 --> 00:01:46,019
+An unsupported note is removed during review, before publication.
+
+24
+00:01:50,000 --> 00:01:51,900
+A correction is submitted.
+
+25
+00:01:51,900 --> 00:01:56,358
+This open demo role needs authentication before a real pilot.
+
+26
+00:02:00,500 --> 00:02:04,193
+When a Dindi is not registered, Vani-Doot says so.
+
+27
+00:02:04,193 --> 00:02:09,733
+It offers the selected halt area's help point, not an invented destination.
+
+28
+00:02:12,412 --> 00:02:16,662
+Dindi 999 is not a registered Dindi. Please check the number.
+
+29
+00:02:16,662 --> 00:02:20,923
+For help: Wakhari palkhi ground help point (blue signboard).
+
+30
+00:02:25,400 --> 00:02:30,188
+The original ambition is a voice line reachable from a feature phone.
+
+31
+00:02:30,188 --> 00:02:33,657
+Today is a working web prototype with sample data.
+
+32
+00:02:33,657 --> 00:02:39,417
+Next come shared storage, authenticated reporters, and an assisted ten-Dindi pilot.
+
+33
+00:02:39,417 --> 00:02:41,707
+Phone access remains to be built.
+
+34
+00:02:45,100 --> 00:02:46,963
+One leader's update.
+
+35
+00:02:46,963 --> 00:02:49,759
+Many pilgrims' spoken answers.

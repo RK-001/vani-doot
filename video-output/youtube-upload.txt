@@ -1,0 +1,41 @@
+TITLE
+Vani-Doot | One leader's update, many pilgrims' spoken answers | Wari prototype
+
+VISIBILITY
+Owner approval required before upload. No upload has been made.
+
+DESCRIPTION
+Vani-Doot is a voice-first prototype for the Pandharpur Wari.
+
+This 2:50 demonstration records the actual live website. A leader enters a Marathi update for Dindi 47, reviews Sarvam-assisted fields in four languages, and publishes it. A pilgrim asks in Kannada using number words and hears the matching confirmed camp information: Vitthal temple, behind the ST stand, until six in the evening, confirmed by Ramesh Patil just now.
+
+The volunteer demonstration reviews dirty toilets, no water and no door latch. Optional notes are cleared during review and a correction is submitted and published. The video does not claim that a subsequent toilet lookup was checked. The unknown-Dindi scene plays the website's real refusal and the Wakhari selected-area help-point line.
+
+Typed input is shown; Wispr Flow dictation is supported. Narration uses a generic installed synthetic voice. The Kannada camp answer and English refusal are the website's actual generated audio, captured from its playback responses; they are not replaced with narrator speech. Review pauses have been extended for readability.
+
+Original vision: phone-accessible voice assistance, including feature phones. Phone calls are not implemented. Today's product is a web prototype with sample data. Next steps include shared persistent storage, authenticated reporters and an assisted ten-Dindi pilot. No existing pilot partnership or achieved field impact is claimed.
+
+All people and records shown are sample data. The live site's in-memory state is best effort. No reset, clock change or simulated-failure toggle was used for this recording.
+
+Theme: Public infrastructure and civic services
+Website: https://vani-doot.netlify.app/
+Code: https://github.com/RK-001/vani-doot
+
+Informational assistance, not an emergency service. No network-reliability claim.
+
+CHAPTERS
+0:00 The moving-destination problem
+0:12 Leader: enter, review and publish
+0:55 Kannada question and actual spoken answer
+1:33 Volunteer: review conditions and publish
+2:00 Unknown Dindi and human help
+2:25 Built today and next steps
+2:45 One update, many spoken answers
+
+FILES
+Vani-Doot-Demo.mp4 - 1920 x 1080, 30 fps, 2:50, H.264 video, AAC audio
+subtitles.srt - editable English captions; captions are also burned into the video
+thumbnail.png - 1280 x 720 with an actual website crop
+
+RECORDING LIMITS
+The optional post-publication toilet lookup was not recorded. No genuine dictation or phone call is claimed. No YouTube publication has been performed.
