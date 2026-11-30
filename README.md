@@ -7,6 +7,14 @@ Vani-Doot is a voice-first web prototype that carries a **Dindi leader's confirm
 
 Theme: **Public infrastructure and civic services.**
 
+| | |
+| --- | --- |
+| Live demo | https://vani-doot.netlify.app (best effort, see [Known limits](#known-limits)) |
+| Demo video | *YouTube link* |
+| Pitch deck | [docs/Vani-Doot-Pitch.pdf](docs/Vani-Doot-Pitch.pdf) (source: [docs/PITCH.md](docs/PITCH.md)) |
+
+The long-term vision is a **phone-accessible voice line**, including feature phones when a call can connect. That channel is not implemented. This repository demonstrates the information engine (dictated updates, human confirmation, deterministic lookup and spoken answers) through a web interface.
+
 ## The flow
 
 | Role | Speaks (Wispr Flow) | What happens |
@@ -20,11 +28,11 @@ Voice input comes from [Wispr Flow](https://wisprflow.ai) dictating into the lar
 ## Honest by design
 
 - **The AI never writes a pilgrim's answer.** It only proposes fields that a human confirms, and it classifies the pilgrim's question. Answers are fixed sentence templates filled with confirmed records ([lib/domain/answers.ts](lib/domain/answers.ts)).
-- Every answer says **who confirmed it and when**. Information **expires after 1 hour**, and a newer update replaces the old one.
-- Unregistered Dindi, no update, expired data or an unclear question gives a plain "I don't know" plus the **nearest human help point**, both shown and spoken.
+- Answers with a confirmed record say **who confirmed it and when**. Information **expires after 1 hour**, and a newer update replaces the old one. The expiry window is a prototype policy, not a guarantee that conditions cannot change sooner.
+- Unregistered Dindi, no update, expired data or an unclear question gives an explicit uncertainty response plus the **help point for the selected halt area**, both shown and spoken. There is no GPS-based nearest-help-point lookup.
 - If the AI and a plain parser disagree on a Dindi number, the app **asks** instead of guessing. A stray number ("lost 2 hours ago") is never taken as a Dindi number without the AI checking the sentence.
 - If a leader or volunteer leaves one language blank, pilgrims hear the nearest confirmed version (Marathi ↔ Hindi, then English) rather than a sentence with a gap.
-- Only the registered leader of a Dindi (PIN) can publish for it, and repeated wrong PINs lock out for a minute. No pilgrim location, phone number or identity is collected.
+- Camp publication checks the Dindi's demo PIN, and repeated wrong PINs lock out for a minute. The sample PINs are public, not production authentication. No GPS location, phone number or pilgrim account is required; recent query text is logged in memory, and AI requests are sent to the configured provider.
 - The speech endpoint only voices answers this server has just produced, so a public deployment cannot be used as a free text-to-speech service on your Sarvam credit.
 
 ## Run it (no keys needed)
@@ -58,7 +66,7 @@ cp .env.example .env.local   # Windows: copy .env.example .env.local
 4. **Volunteer** (`/volunteer`): dictate a toilet report and publish it, or mark it as a correction of an existing one.
 5. **Operator** → *Clock +30 min* twice: the pilgrim now hears that the information is over an hour old, plus the help point.
 
-In every dictation box, **Ctrl+Enter** (⌘+Enter on a Mac) does the same as the button, so a full demo needs no mouse after dictating. *Reset demo data* also clears rate limits and PIN lockouts, so running `npm run smoke` right before a demo is safe.
+In every dictation box, **Ctrl+Enter** (⌘+Enter on a Mac) submits the message. Review, language selection and publication still require interaction. *Reset demo data* also clears rate limits and PIN lockouts. Run `npm run smoke` before recording, not between scenes: it resets the published records.
 
 ## What is real and what is simulated
 
@@ -83,6 +91,8 @@ lib/providers/  Sarvam client, prompts, lenient AI-output schemas, rule fallback
 lib/store/      in-memory store behind a small interface
 data/seed.ts    sample Dindis, leaders, halt areas and help points
 docs/SPEC.md    original product specification (written before the build)
+docs/PITCH.md   pitch deck as Marp slides (exported to docs/Vani-Doot-Pitch.pdf)
+docs/DEMO-VIDEO.md  step-by-step brief for recording the demo video
 scripts/smoke.mjs  end-to-end API check used locally and in CI
 ```
 
@@ -99,7 +109,17 @@ GitHub Actions ([.github/workflows/ci.yml](.github/workflows/ci.yml)) runs all f
 
 ## Known limits
 
-- With a Sarvam key, the AI was checked on sample Marathi, Roman-script Marathi (with a self-correction), Kannada and number-word phrases. All gave correct fields, with extraction in under 1 s and speech in under 2 s. Real pilgrims' accents and noisy dictation are still untested.
+- With a Sarvam key, sample Marathi, Roman-script Marathi, Kannada and number-word phrases have been exercised. Drafts can contain unsupported details and require review; these checks are not a language-accuracy or latency benchmark. Real pilgrims' accents and noisy dictation are still untested.
 - The Marathi, Kannada and Hindi answer templates and pilgrim-screen labels should be reviewed by native speakers before a field pilot.
 - Spoken number words (e.g. "सत्तेचाळीस", "ನಲವತ್ತೇಳು") are understood by the AI only; the plain-text cross-check covers digits in all three scripts and English number words. The answer always repeats the Dindi number so the pilgrim can catch a mistake.
 - The operator page is unprotected. Disable or protect it before any public deployment.
+- **The live link is best effort.** Data is held in server memory, and Netlify can run several server instances at once, each with its own copy. On the live site, a just-published update or a demo clock change can therefore be missing from the next request. For a reliable recording, run locally (`npm run build` then `npm run start`), following [docs/DEMO-VIDEO.md](docs/DEMO-VIDEO.md). Shared durable storage is required before a field pilot.
+
+## Pitch deck
+
+The deck is written as [Marp](https://marp.app) slides in [docs/PITCH.md](docs/PITCH.md). To re-export the PDF after editing:
+
+```bash
+cd docs
+npx @marp-team/marp-cli PITCH.md --allow-local-files --pdf -o Vani-Doot-Pitch.pdf
+```
