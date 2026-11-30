@@ -1,185 +1,110 @@
-<!-- BEGIN:nextjs-agent-rules -->
+# Vani-Doot: website-only AI demo video brief
 
-## This is NOT the Next.js you know
+**Website: https://vani-doot.netlify.app/**
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+Visit the live website, perform the activities below, record the real interactions and create a polished hackathon demo video. Everything needed for the product demonstration is available through the website.
 
-This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+**No installation, source-code access, terminal commands, development environment or API calls are required.** Use the visible website controls only.
 
-<!-- END:nextjs-agent-rules -->
+## 1. Copy this prompt to the video-producing AI
 
-# Vani-Doot: AI-ready demo video production instructions
+Give the AI this entire document, including the scene instructions.
 
-Produce a **real product demonstration**, not an animated pitch masquerading as one. The original idea is a phone-accessible voice messenger for Wari pilgrims; today's submission demonstrates its information workflow through a web interface.
+> Create the actual finished demo video for Vani-Doot, not just a script or storyboard.
+>
+> Open https://vani-doot.netlify.app/ in your browser. Follow the website activities in this brief and record the real application. Use the website's spoken answers, short English narration, readable English subtitles and simple title cards.
+>
+> Target 2 minutes 50 seconds; never exceed 3 minutes. Show a leader submitting a camp update, reviewing and publishing it, then a pilgrim asking in Kannada and hearing the answer. Also show the volunteer workflow and an honest unknown-information response.
+>
+> You may type the provided inputs. Display "Typed input shown; Wispr Flow dictation is supported." Do not pretend typing is genuine voice dictation. If actual Wispr Flow dictation is available, show it honestly.
+>
+> Do not invent application screens, results, voices or successful actions. Use the real website and the actual answers it produces. Never alter the application to force an outcome.
+>
+> Generate the narration, captions, title cards and final edit with your available video tools. Deliver the finished MP4, subtitles, thumbnail and YouTube upload text. Check that the exported video plays correctly and is under 3 minutes.
+>
+> Do not publish to YouTube without the owner's approval. If you cannot browse, record or export video, explain the missing capability rather than claiming the video is complete.
 
-## Start here: prompt to give the video-producing AI
+## 2. Output and style
 
-Give the AI **this entire document**, not only the prompt below. Also provide access to the local application or authorised screen recordings.
-
-```text
-You are the video producer for Vani-Doot's hackathon submission.
-
-Create and export the actual finished demo video, not just a script,
-storyboard, list of ideas or instructions for someone else.
-
-Read this entire production brief. Follow its six-scene sequence.
-Use real app footage, the app's real spoken responses, original title
-cards, a calm English narrator, and readable English subtitles.
-Target 172 seconds; never exceed 180 seconds.
-
-You may generate the title cards, diagrams, narration and transitions.
-Do not generate imitation app screens, invent results, or fake dictation.
-If genuine Wispr Flow footage is unavailable, proceed with automated
-typed input and its visible disclosure. Adjust the narration accordingly.
-
-Capture the application locally if browser and shell tools are available.
-Otherwise edit supplied real recordings. If neither is available, ask
-for the recordings; do not present a screenshot montage as an end-to-end
-product demonstration.
-
-Keep API keys private. Do not alter the application to force outcomes.
-Do not upload to YouTube without the owner's separate approval.
-
-Deliver Vani-Doot-Demo.mp4, subtitles.srt, thumbnail.png,
-youtube-upload.txt, and validation.txt. Verify the exported MP4's
-duration, audio, readable captions and complete product journey.
-Return the actual file locations and clearly identify any unfinished item.
-```
-
-### Default decisions: proceed without asking about every detail
-
-- **Style:** clean product demo, warm saffron accents, no cinematic stock-footage montage.
-- **Narration:** neutral, calm Indian-English voice; use the scripts in section 4.
-- **Input:** genuine dictation if supplied; otherwise automated typing with disclosure.
-- **Output voice:** the application's recorded Kannada and English answers, not a replacement narrator.
-- **Music:** none. This avoids distracting from speech and removes licensing ambiguity.
-- **Upload:** prepare the files and upload text; leave publication to the owner.
-- **Output folder:** an owner-approved folder outside the source repository, for example `D:\Practice\Hackathon\demo-output`.
-
-Only ask when a required capability, recording, authorisation or privately configured provider is missing. Do not ask the owner to paste a secret into chat. If a genuine video-generation blocker remains, state it explicitly; a storyboard is not a completed MP4.
-
-| Deliverable | Requirement |
+| Item | Requirement |
 | --- | --- |
-| Final video | Target **2:52**; hard limit **3:00**. Keep a few seconds of margin. |
-| Format | 1920×1080, 30 fps, MP4 with H.264 video and AAC audio |
-| Submission | YouTube, Public or Unlisted; verify playback while signed out |
-| Main proof | A new camp update is entered, reviewed, published, queried in another language and heard aloud; genuine dictation is shown when available |
-| Trust proof | An unpublished draft stays unavailable; an expired update produces no current destination |
-| Secondary proof | A volunteer correction changes the toilet conditions returned to pilgrims |
-| Context | [Pitch slides](PITCH.md) · [Pitch PDF](Vani-Doot-Pitch.pdf) · [README](../README.md) |
-| Links | https://github.com/RK-001/vani-doot · https://vani-doot.netlify.app |
+| Finished video | `Vani-Doot-Demo.mp4`, target 2:50, maximum 3:00 |
+| Picture | Landscape, preferably 1920×1080 at 30 fps |
+| Audio | Clear English narrator plus the website's actual spoken answers |
+| Captions | English subtitles, including translations of Marathi and Kannada |
+| Additional files | `subtitles.srt`, `thumbnail.png`, `youtube-upload.txt` |
+| Visual style | Clean product demonstration; warm background, saffron accents, large readable text |
+| Music | None; keep the spoken answers easy to hear |
+| Publication | Prepare the files; owner approves the YouTube upload |
 
-## 1. What judges should remember
+Use your available recording and video-creation tools. This brief specifies **what to show**, not which software or technical pipeline to use.
+
+### The message judges should remember
 
 > **One leader's update becomes many pilgrims' spoken answers.**
 
-The destination moves; the pilgrim may know a Dindi number without knowing its current camp landmark. Vani-Doot connects a leader's update to a language-accessible answer, with human review, source attribution and expiry.
+During the Wari pilgrimage to Pandharpur, groups called **Dindis** move between halt villages. A separated pilgrim may know their Dindi number without knowing its current camp landmark.
 
-Keep three distinctions clear:
+Vani-Doot connects a leader's reviewed update to a spoken answer in the pilgrim's language. Toilet reports use the same review-and-publish workflow.
 
-- **Vision:** phone access, including feature phones, when a call can connect.
-- **Built:** Wispr Flow dictation into web text boxes; Sarvam-assisted fields and spoken answers; confirmed-record lookup.
-- **Not proved:** phone connectivity, offline operation, native-speaker accuracy, real reunions or pilot impact.
+**Original vision:** phone-accessible voice assistance, including feature phones.  
+**Working today:** the web prototype shown in this video. Phone calls are not implemented.
 
-Do not frame this as a generic chatbot or a replacement for help-desk volunteers. The contribution is the **source → review → publication → lookup** workflow.
+## 3. Before recording
 
-## 2. Production rules
+1. Open **https://vani-doot.netlify.app/**.
+2. Use a clean browser view without private tabs, notifications or account details.
+3. Make the website text comfortably readable in the recording.
+4. Confirm your recording captures the website's sound. Listen to a short playback sample.
+5. Keep a small **"Live website · sample data"** caption on product scenes.
+6. If entering text automatically, show the typed-input disclosure while it appears.
 
-1. **Record locally.** Netlify's in-memory server instances can disagree. Do not use the live site for the publish-to-lookup proof or silently alternate between local and live records. Caption the recording **"Local prototype · sample data"**.
-2. **Actual dictation is preferred.** Show genuine Wispr Flow use and the resulting text. Do not animate a microphone overlay or splice synthetic speech onto pasted text to imply real recognition.
-3. **Automated typing is an acceptable production path.** Visibly label it **"Typed input shown; Wispr Flow dictation is supported."** Narrate "enters" rather than "dictates". That take demonstrates the application workflow, **not** Wispr recognition. Proceed with this path if genuine footage is unavailable; an actual dictation clip can strengthen it later.
-4. **Use the application's actual audio.** Capture system/tab audio; never dub an independently generated answer over the UI. Narration must not overlap dictation or app speech.
-5. **Preserve the evidence.** Keep submission, review, confirmation, result and error states visible. Trim waiting with a visible cut, never describe an edited sequence as real-time latency. Do not manufacture an AI mistake for a correction scene.
-6. **No secrets or personal data on screen.** Hide terminals, environment files, provider dashboards, notifications, browser account details and unrelated tabs. Use only sample data; do not upload the owner's key to another service.
-7. Use original diagrams, supplied screenshots and licensed narration/music. No voice cloning. Prefer no music during product scenes.
-8. Transcribe the **actual** spoken answer into English subtitles. Split long captions into short, readable chunks; do not cover the answer, confirmer or help-point card.
-9. Say **"help point for the selected halt area"**, not "nearest". Say **"human-confirmed report"**, not independently verified or guaranteed safe.
-10. Publishing a YouTube video and changing account visibility require the owner's approval. Creating the video does not itself authorise an upload.
+**Shared-demo caution:** other people may be using the site. Do not reset all data, change the shared clock or toggle simulated failures for this recording. The unknown-Dindi scene below demonstrates an honest refusal without affecting other visitors.
 
-## 3. Prepare off camera
+**Live-site limitation:** published records can sometimes be missing from a later request because the hosted demo does not use shared persistent storage. Verify what actually appears. If a just-published update is missing, retry the lookup once. If it still fails, report the limitation; do not splice in a seeded answer and pretend it came from that publication.
 
-Use the owner's existing checkout if available. Otherwise:
+## 4. Video sequence: approximately 2:50
 
-```powershell
-git clone https://github.com/RK-001/vani-doot.git
-Set-Location vani-doot
-npm.cmd ci
-# Owner configures .env.local privately. Never display or transmit its contents.
-npm.cmd run build
-npm.cmd run start
-```
+These are editing budgets, not claims about website speed. Shorten silent waits and optional narration, never the essential spoken answer.
 
-On macOS/Linux use `npm` instead of `npm.cmd`. The default address is `http://localhost:3000`; if occupied, use `npm.cmd run start -- -p 3100` and substitute that port everywhere. Do not kill unrelated processes.
+| Time | Scene |
+| --- | --- |
+| 0:00–0:12 | The moving-destination problem |
+| 0:12–0:55 | Leader enters, reviews and publishes |
+| 0:55–1:33 | Pilgrim asks in Kannada and hears the answer |
+| 1:33–2:00 | Volunteer reports toilet conditions |
+| 2:00–2:25 | Unknown information and human help |
+| 2:25–2:50 | Original vision, current build and closing links |
 
-In a second terminal, off camera:
+### Scene 1 — The problem
 
-```powershell
-npm.cmd run smoke -- http://localhost:3000
-```
+Show a simple title card:
 
-The smoke check resets records. **Never run it between recorded scenes.**
+**"I know my Dindi number. Where are they camped now?"**
 
-### Browser and audio preflight
+Small caption: **"Illustrative Wari scenario"**
 
-- Use one local server process throughout. Do not rebuild, restart or reset it mid-journey.
-- Clean browser window, notifications off, no bookmarks or account details. Fit a readable page into a 1080p recording; zoom about 110–125% if needed.
-- For genuine dictation footage, keep Wispr Flow available and use window/screen capture: tab-only capture may miss the overlay. An automated typed-input take does not require Wispr Flow to be running.
-- Open `/operator`: the key-configured notice is only a configuration check, **not proof of a successful AI request**. Confirm **AI failure: off** and clock offset **0**.
-- Rehearse extraction and a spoken answer. If fallback warnings appear, resolve them or disclose fallback use; do not claim a Sarvam result.
-- Capture a short sample, listen to it and check both dictation and system audio. Reading the device-volume setting is not enough.
-- Measure the **full Kannada camp answer and full English expired answer**. Use those actual durations in the edit; do not assume a ten-second response.
-- After rehearsal, **Reset demo data**, then check clock offset **0**. Camp 12 is seeded; **camp 47 is not**.
-- Prepare two tabs: `/leader` and `/pilgrim`. Explicitly choose language and halt area after each navigation. The selections are not persisted across pages.
+**Narration:**
 
-### Scope of the take
+> During the Wari, a pilgrim may know their Dindi number but not today's camp landmark. Vani-Doot turns a leader's update into a spoken answer.
 
-The full multilingual review is long. Show the landmark and directions clearly, then a brief scroll to timing and publication. Do not rush through every field.
+Then show the homepage briefly. Do not spend the opening on a long logo animation or stock-footage montage.
 
-Priorities if time is tight:
+### Scene 2 — Leader: enter, review, publish
 
-1. Genuine leader dictation, visible human review, publication and the full Kannada answer.
-2. Expired answer with its spoken help point.
-3. Unpublished-draft check.
-4. Toilet correction, shown briefly.
+**Open: https://vani-doot.netlify.app/leader**
 
-Cut extra introductions, repeated narration and additional language-switch playback first. Never speed up the spoken answer or stretch beyond three minutes.
+1. Choose **47 · Sant Namdev Dindi**.
+2. Enter the public demo leader PIN **4747**.
+3. Enter this in **Camp update**:
 
-## 4. Edit timeline: target 2:52
+   > दिंडी ४७ विठ्ठल मंदिरात थांबली आहे, एसटी स्टँडच्या मागे, संध्याकाळी सहा वाजेपर्यंत इथेच आहोत
 
-The timings below are **edit budgets**, not performance claims. The narration script is deliberately short. Record each scene, measure its speech, then adjust the silent UI beats within the overall limit.
+   English meaning: "Dindi 47 has stopped at the Vitthal temple, behind the ST stand. We are here until six in the evening."
 
-| Time | Scene | Evidence |
-| --- | --- | --- |
-| 0:00–0:12 | Moving destination | One story card, not a long montage |
-| 0:12–0:55 | Leader: draft to publication | Dictation or disclosed typing, fields, unpublished check, confirmation |
-| 0:55–1:33 | Pilgrim: Kannada answer | Same new record, actual spoken output |
-| 1:33–2:00 | Toilet correction | Changed conditions and changed lookup |
-| 2:00–2:29 | Expired camp | Clock simulation labelled; refusal and human help |
-| 2:29–2:52 | Vision, limits and ask | Working web engine now; phone access next |
-
-### Scene 1 — Moving destination
-
-Card: **"I know my Dindi number. Where are they camped now?"**
-
-Add **"Illustrative Wari scenario"**. Use a simple original diagram or text card; do not imply stock footage is a real user interview.
-
-**VO:** "During the Wari, a pilgrim may know their Dindi number but not today's camp landmark. Vani-Doot turns a leader's update into a spoken answer."
-
-Show the name and theme in a small footer. The first product action starts at about 0:12.
-
-### Scene 2 — Leader: unpublished draft to confirmed record
-
-1. In `/leader`, choose **47 · Sant Namdev Dindi**; enter public demo PIN **4747**.
-2. Click the **Camp update** box. Use genuine Wispr Flow dictation, or type the following with the automated-input disclosure:
-
-   ```text
-   दिंडी ४७ विठ्ठल मंदिरात थांबली आहे, एसटी स्टँडच्या मागे, संध्याकाळी सहा वाजेपर्यंत इथेच आहोत
-   ```
-
-   Translation: "Dindi 47 has stopped at the Vitthal temple, behind the ST stand. We are here until six in the evening."
-
-3. Press **Understand**. Wait for **Review before publishing**; retain any visible uncertainty notice.
-4. Show **What you said** and the draft fields. Expected meanings—not exact strings:
+4. Press **Understand**.
+5. Show **Review before publishing**, the original message and the proposed language versions.
+6. Review the landmark, directions and timing:
 
    | Field | Expected meaning |
    | --- | --- |
@@ -187,319 +112,174 @@ Show the name and theme in a small footer. The first product action starts at ab
    | Directions | Behind the ST stand |
    | Timing | Until 6 pm |
 
-   Four language versions are proposed. Check the versions the recorder understands; do not claim one leader has validated languages they cannot read. Use a fluent reviewer for any narrated translation claim.
+7. Correct an actual unsupported detail if one appears. Otherwise simply review the fields; do not manufacture a mistake.
+8. Press **Confirm & publish** and hold the publication notice long enough to read.
 
-5. Before publishing, switch to the prepared pilgrim tab: **English**, **Wakhari**, question **Dindi 47**. Press **Find**. Hold the **no confirmed update** result briefly. Caption **"A draft is not a public camp update."** If app speech starts, finish or cut that segment before narration resumes.
-6. Return to the still-open leader draft. Correct an actual error if present; otherwise visibly review it without inventing one. Press **Confirm & publish** and hold the green publication notice.
+**Narration for typed input:**
 
-**VO, only over silent review/navigation:** "This is a new update for Dindi 47, not a seeded answer. Wispr Flow captures Marathi. Sarvam proposes fields; the leader reviews them. A draft stays unavailable until confirmation."
+> The leader enters a Marathi update. Sarvam proposes fields in four languages. The original message stays visible for review, and the leader confirms before publishing.
 
-**Typed-input take:** replace "Wispr Flow captures Marathi" with "Typed input is shown here" and keep the disclosure from section 2 visible.
+For genuine dictation footage, replace "enters" with "dictates with Wispr Flow".
 
-### Scene 3 — Pilgrim: same record, another language
+Do not claim this is the first-ever update for Dindi 47: the public demo may already contain another visitor's record. Do not claim a draft is unavailable unless that state was actually checked.
 
-1. Return to `/pilgrim`. Explicitly select **ಕನ್ನಡ** and **ವಾಖರಿ / Wakhari**.
-2. Dictate, or enter with the typed-input disclosure:
+### Scene 3 — Pilgrim: Kannada question, spoken answer
 
-   ```text
-   ದಿಂಡಿ ನಲವತ್ತೇಳು ಎಲ್ಲಿದೆ?
-   ```
+**Open: https://vani-doot.netlify.app/pilgrim**
 
-   Translation: "Where is Dindi forty-seven?"
+1. Select **ಕನ್ನಡ** in the language selector.
+2. Select **ವಾಖರಿ / Wakhari** as the halt area.
+3. Enter:
 
-   For automated production, enter this text transparently. Do not present a text-entry test as speech-recognition validation. Use a genuine fluent-speaker clip if one has been supplied.
+   > ದಿಂಡಿ ನಲವತ್ತೇಳು ಎಲ್ಲಿದೆ?
 
-3. Press **ಹುಡುಕಿ**. Wait for the answer and audio. If autoplay is blocked, press **▶ ಆಲಿಸಿ**; that is normal browser behavior.
-4. **Play the full Kannada camp answer with no narration.** Keep the landmark, directions, timing and **Ramesh Patil** attribution visible. The update age may be "just now" or a number of minutes; subtitles must match the actual result.
-5. Do not add a Marathi replay to the primary edit; it consumes time without proving a new workflow.
+   English meaning: "Where is Dindi forty-seven?"
 
-Expected meaning: "Dindi 47 is at the Vitthal temple, behind the ST stand, until 6 pm. Confirmed by Ramesh Patil [actual update age]."
+4. Press **ಹುಡುಕಿ**.
+5. Wait for the answer. If playback does not start, press **▶ ಆಲಿಸಿ**.
+6. **Let the full Kannada camp answer play with no narration over it.**
+7. Keep the answer, confirmer and update age visible.
 
-**VO, before or after—not during—the answer:** "A Kannada question retrieves that published update. Sarvam speaks the result. The sentence uses a fixed template and human-approved fields, rather than inventing a destination during lookup."
+Check that the result matches the record published in Scene 2: **Vitthal temple, behind the ST stand, until 6 pm**, confirmed by **Ramesh Patil**. The update age must match the actual result.
 
-**Visible distinction:** number words exercise AI interpretation; script digits also have a deterministic parser. Do not claim the parser independently validates all Indic number words.
+If number words are misunderstood, enter **ದಿಂಡಿ ೪೭ ಎಲ್ಲಿದೆ?** instead. Disclose that Kannada digits were used; do not retain a claim about successful number-word interpretation.
 
-### Scene 4 — A toilet report changes
+**Narration before or after playback:**
 
-1. In `/volunteer`, choose **Wakhari**; keep sample name **Volunteer Meena**.
-2. Enter this report; genuine Roman-script Marathi dictation is preferable:
+> A Kannada question retrieves the published update. The website speaks a fixed sentence template filled with reviewed fields, including who confirmed it and when.
 
-   ```text
-   Bus stand javal sandas ghan aahe, pani nahi, darala kadi nahi
-   ```
+English subtitle meaning:
 
-   Translation: "The toilets near the bus stand are dirty, with no water and no latch on the door."
+> Dindi 47 is at the Vitthal temple. Behind the ST stand. Until 6 pm. Confirmed by Ramesh Patil [actual update age].
 
-3. Press **Understand**. Show **Dirty**, **Not available**, **No** for cleanliness, water and privacy.
-4. Check every notes field. Remove any unsupported assertion, such as an invented queue condition. Keep genuine review edits; never add a mistake to stage a correction.
-5. Under **This report is**, choose **A correction of: Toilets near the bus stand (Volunteer Meena)**. Press **Confirm & publish**.
-6. Open `/pilgrim`, explicitly select **English** and **Wakhari**, enter **toilet**, and press **Find**. Show the returned **dirty / water not available / privacy no** conditions; the earlier clean report must not appear.
+Use the actual spoken wording and age in the final subtitles. Do not replace the website's voice with a separate generated answer.
 
-The primary edit can use the result card with captions rather than another full voice playback. Stop or cut app audio before narration resumes.
+### Scene 4 — Volunteer: report conditions
 
-**VO, during silent review only:** "The same workflow handles toilet conditions. A volunteer correction replaces the earlier report. This demo role is open; a pilot would authenticate designated reporters."
+**Open: https://vani-doot.netlify.app/volunteer**
 
-If this scene cannot fit, shorten the dictation footage with a labelled cut. Preserve the changed conditions, correction selection, publication notice and changed lookup.
+1. Choose **Wakhari**.
+2. Use the sample reporter name **Volunteer Meena**.
+3. Enter:
 
-### Scene 5 — The system refuses an expired destination
+   > Bus stand javal sandas ghan aahe, pani nahi, darala kadi nahi
 
-1. `/operator`: press **Clock +30 min** twice, waiting for the displayed offset to update after each press.
-2. Caption **"Demo clock advanced by 60 minutes"**. This is a simulated clock, not an actual hour of elapsed recording.
-3. In `/pilgrim`, explicitly select **English**, **Wakhari**, question **Dindi 47**; press **Find**.
-4. The answer must be expired, with **no current location** given.
-5. **Play the full English refusal and help-point line.** Keep the human-help card in frame.
+   English meaning: "The toilets near the bus stand are dirty, with no water and no latch on the door."
 
-Expected wording:
+4. Press **Understand**.
+5. Show the proposed **Dirty**, **Not available**, **No** conditions for cleanliness, water and privacy.
+6. Check the notes and remove unsupported details before publishing.
+7. If the matching sample bus-stand report is offered under **This report is**, select its **A correction of…** option. Otherwise publish as a new report and describe it as such.
+8. Press **Confirm & publish**. Show the real notice.
+9. If time permits, open the pilgrim page, explicitly select **English**, **Wakhari**, and ask **toilet**. Show the returned conditions only if they match the published report.
 
-> "The last update for Dindi 47 is over an hour old, so its current location cannot be given. For help: Wakhari palkhi ground help point (blue signboard)."
+**Narration:**
 
-**VO before the playback:** "After expiry, the system refuses a destination and offers human help."
+> The same workflow handles toilet conditions: cleanliness, water and privacy. A volunteer reviews the report before publication. This open demo role would need authentication before a real pilot.
 
-The one-hour window is a prototype policy, not a guarantee of accuracy during that hour. The help point is selected by halt area, not distance or GPS.
+Only say "the old report was replaced" if a correction was actually selected and its changed lookup was observed. Do not describe a dirty facility as safe or recommended.
 
-### Scene 6 — The ambition, with an honest boundary
+### Scene 5 — An honest unknown answer
 
-Closing card:
+**Open: https://vani-doot.netlify.app/pilgrim**
 
-**Built:** web workflow · reviewed records · spoken answers  
-**Next:** phone callback access · assisted pilot with 10 Dindis  
-**Seeking:** leaders, a help-point organiser and language reviewers
+1. Select **English** and **Wakhari**.
+2. Enter **Dindi 999**.
+3. Press **Find**.
+4. Show the unknown-Dindi response and the human-help card.
+5. **Play the actual refusal and help-point line without narration over it.**
 
-Then show:
+Expected meaning:
 
+> Dindi 999 is not a registered Dindi. Please check the number. For help: Wakhari palkhi ground help point (blue signboard).
+
+**Narration before playback:**
+
+> When there is no registered Dindi, it says so and offers the selected area's help point instead of inventing a destination.
+
+This is an **unknown-Dindi** demonstration, not an expired-update demonstration. Do not label it as expiry. The one-hour policy can be mentioned in the closing card without changing the site's clock.
+
+### Scene 6 — The original vision and close
+
+Show two short cards:
+
+**Built today**  
+Reviewed updates · multilingual spoken answers · corrections · one-hour expiry policy
+
+**Original vision / next steps**  
+Phone callback access · authenticated reporters · assisted ten-Dindi pilot
+
+**Narration:**
+
+> The original ambition is a voice line reachable from a feature phone. Today is a working web prototype with sample data. Next come shared storage, authenticated reporters and an assisted ten-Dindi pilot. Phone access remains to be built.
+
+End on:
+
+**Vani-Doot — One leader's update. Many pilgrims' spoken answers.**
+
+- **https://vani-doot.netlify.app/**
 - **https://github.com/RK-001/vani-doot**
-- **https://vani-doot.netlify.app — best-effort prototype**
-- **Local recording · sample data**
 
-**VO:** "The original ambition is a voice line reachable from a feature phone. Today is a working web prototype with sample data. Next: shared storage, authenticated reporters and an assisted ten-Dindi pilot. Phone access remains to be built."
+Keep the end card visible for at least three seconds. Do not claim achieved impact, existing pilot partners or guaranteed network connectivity.
 
-Finish on the name and links for at least three seconds. Do not claim achieved reunion time savings, partners or user traction.
+## 5. Editing rules
 
-## 5. Captions and presentation
+- Use **real browser footage**, not AI-generated replicas of the interface.
+- Keep essential clicks, review, publication notices and result cards visible.
+- Use short cuts or gentle fades; avoid distracting transitions.
+- Add readable English subtitles for narration and the website's Marathi/Kannada speech.
+- Keep captions clear of the landmark, confirmer and human-help information.
+- Do not overlap narration with the website's spoken answers.
+- Preserve visible uncertainty notices. Do not edit a failure into an apparent success.
+- Say **"help point for the selected halt area"**, not "nearest help point": the website does not use GPS ranking.
+- Use a generic, licensed narrator voice, not an imitation of the founder.
+- Do not show personal browser details or ask for API keys. The website is already deployed.
+- If the available AI cannot record the website's actual sound or export a video, state the limitation and request the missing capability rather than presenting a silent montage as complete.
 
-### Translation guide
+## 6. Final check and delivery
 
-These translations are guides; final subtitles follow the **recorded** output.
+Watch the exported video from beginning to end and confirm:
 
-| Segment | English caption |
+- [ ] Duration is below three minutes.
+- [ ] The actual live website is shown.
+- [ ] Typed input is disclosed, or genuine dictation is visibly demonstrated.
+- [ ] The leader's review and publication are shown.
+- [ ] The Kannada answer matches the published camp record and is audible in full.
+- [ ] Volunteer publication and any correction claims match the observed actions.
+- [ ] The unknown-Dindi response and selected-area help are audible.
+- [ ] English captions follow the actual answers, not an assumed script.
+- [ ] Phone access is clearly future work; all demo records are sample data.
+- [ ] No private information is visible.
+
+Deliver the actual files:
+
+| File | Contents |
 | --- | --- |
-| Marathi leader message | Dindi 47 is at the Vitthal temple, behind the ST stand, until 6 pm. |
-| Kannada question | Where is Dindi forty-seven? |
-| Kannada answer | Dindi 47 is at the Vitthal temple. Behind the ST stand. Until 6 pm. Confirmed by Ramesh Patil [actual age]. |
-| Roman-script Marathi report | The bus stand toilets are dirty. No water. No latch on the door. |
-| English toilet result | Reported conditions: dirty; water unavailable; privacy no. |
-| Expired result | No current destination is given. Help point for the selected halt area. |
+| `Vani-Doot-Demo.mp4` | Finished video with readable captions |
+| `subtitles.srt` | Editable subtitles matching the final edit |
+| `thumbnail.png` | "Vani-Doot — Find your Dindi. Hear the update." with a real website crop |
+| `youtube-upload.txt` | Title, description and chapter times from the final video |
 
-- Prefer two-line subtitles, about **42 characters per line**; split long answers across sequential captions.
-- Aim for captions on screen long enough to read; inspect at **720p**, not only on a large monitor.
-- Preserve the app's actual Indic script. Do not replace the UI with a mock-up.
-- A small **"Wispr Flow → reviewed fields → spoken answer"** caption can explain the workflow without another architecture slide.
-- A real uncertainty warning is useful evidence. "The AI is never wrong" is not the story.
+Return the file links and mention any activity that could not be completed. Upload to YouTube only after owner approval.
 
-## 6. AI execution workflow: capture → generate → assemble → verify
-
-### Step A — Select a feasible production method
-
-| Available tools/assets | Method |
-| --- | --- |
-| Browser automation, local app, shell and media renderer | Capture the six scenes with Playwright or an equivalent recorder; assemble with FFmpeg, a programmatic editor or a video-generation tool that accepts real footage |
-| Supplied real recordings with audio, plus an editing tool | Edit those recordings; generate only cards, narration, captions and transitions |
-| Real screenshots only | Generate a clearly labelled **screenshot walkthrough**, not the required end-to-end proof. Request missing recordings before treating the submission video as complete |
-| A text-only AI with no media export | Return the exact missing capability and needed inputs. Do not claim a video was generated |
-
-The first two methods can produce the finished submission. **Do not spend the whole task rewriting this brief.**
-
-### Step B — Capture a reproducible product run
-
-1. Start and check the local app as described in section 3.
-2. Record at 1920×1080, or capture at a readable viewport and letterbox it without stretching.
-3. Follow section 4 in order. Keep the **same server state** across scenes 2–5.
-4. In automated capture, enter text with browser input actions, press the real buttons, and wait for the real response cards. Do not inject fabricated fields or alter the DOM to invent a successful result.
-5. Preserve the leader page in a separate tab while checking the unpublished draft. Returning by navigation would lose the unsaved client-side draft.
-6. Set the language and area explicitly after navigation. Wait for the clock to update after each increment.
-7. Record scene boundaries and important events: submission, publication, answer visible, playback start and playback end.
-8. Save the unedited capture separately from the edited clips. Never reset until the complete journey has been captured.
-
-Playwright browser video normally has no system audio. Use the capture method in Step C in that case.
-
-### Step C — Save the actual application speech
-
-Attach response listeners **before** the recorded UI actions. Associate each request with its scene when the request starts, so a delayed response cannot be assigned to the next scene.
-
-Save the actual responses from that run:
-
-| Endpoint | Capture | Purpose |
-| --- | --- | --- |
-| `/api/query` | `answer`, `spoken`, `lang`, `status`, plus the original query and scene identifier | Exact answer text, captions and evidence |
-| `/api/tts` | Request `text` and `lang`; response `audio` and `source`; playback timing | Exact speech corresponding to the visible answer |
-
-For each speech segment:
-
-1. Match the TTS request's **text and language** to the query response's `spoken` and `lang`, not just to the most recent response.
-2. When `audio` is present, decode its base64 into a WAV file. In Node.js:
-
-   ```javascript
-   // ttsResponse is the real /api/tts JSON captured during this scene.
-   await fs.writeFile(audioPath, Buffer.from(ttsResponse.audio, "base64"));
-   ```
-
-3. Keep the **full Kannada camp answer** and the **full English expired answer with help point**. Measure both WAV durations before arranging the timeline.
-4. Place the WAV at the recorded playback beat. Hold the actual result frame if needed so the complete answer stays visible.
-5. Add **"App-generated audio captured from this run; playback assembled in editing."** where audio has been reassembled.
-6. If TTS returns no audio, resolve the missing provider/voice or capture the real browser fallback. Do not dub a different voice and call it Sarvam.
-
-Do not run a new query later merely to obtain speech; timestamps, fields and record state could change. Do not send an arbitrary narration paragraph to `/api/tts`: that endpoint only voices answers produced by the application.
-
-### Step D — Generate the presentation layer
-
-- **Cards:** create original text/vector cards, using warm background `#fffaf2`, saffron `#c2410c`, dark text `#1d1a16`, generous spacing and large headings.
-- **Narration:** generate the six English VO passages from section 4 with a generic, licensed voice. For a typed-input take, apply the specified wording change before synthesis.
-- **Subtitles:** produce a time-aligned SRT from the actual narration and recorded app answers. Use the translation guide as meaning guidance, not as a replacement transcript.
-- **Transitions:** short cuts or fades, about 0.2–0.4 seconds. No spinning logos, dramatic zooms or decorative animations over evidence.
-- **Thumbnail:** 1280×720 PNG with **"Vani-Doot"** and **"Find your Dindi. Hear the update."**, plus a real app crop.
-
-The existing screenshots in [pitch/](pitch/) can support cards or the thumbnail:
-
-- [leader-review.png](pitch/leader-review.png)
-- [pilgrim-answers.png](pitch/pilgrim-answers.png)
-- [volunteer-review.png](pitch/volunteer-review.png)
-
-These assets supplement real recordings; they do not prove button clicks or speech recognition. Generative video tools must not redraw the UI or invent Marathi/Kannada text.
-
-### Step E — Assemble a concrete timeline
-
-Create a renderable timeline rather than vaguely asking for a "professional video". For every segment record:
-
-- Scene identifier and real source footage.
-- Final start time and duration.
-- Trim points and any held result frame.
-- Narration file and offset.
-- App-audio file and offset.
-- Caption/disclosure text with start and end times.
-
-Use the six budgets from section 4 as the starting point. At 172 seconds and 30 fps, the target is **5,160 frames**. Adjust cuts to actual media durations; never truncate required app speech to satisfy an assumed timing.
-
-**Audio rule:** narration and app speech must occupy different intervals. A scene must contain silence if neither is speaking; no music is required.
-
-For FFmpeg-based assembly:
-
-1. Render each scene with identical dimensions, frame rate and codec settings.
-2. Give each scene a complete audio track, inserting silence where necessary.
-3. Concatenate the scene files, then burn in the final SRT and export.
-
-Example concatenation list:
-
-```text
-file 'scene01.mp4'
-file 'scene02.mp4'
-file 'scene03.mp4'
-file 'scene04.mp4'
-file 'scene05.mp4'
-file 'scene06.mp4'
-```
-
-Run from the output folder. The example assumes the scenes are already 1920×1080, 30 fps, with matching audio/video formats:
-
-```powershell
-ffmpeg -f concat -safe 0 -i scenes.txt -c copy assembled.mp4
-ffmpeg -i assembled.mp4 -vf "subtitles=subtitles.srt" -c:v libx264 -preset medium -crf 20 -pix_fmt yuv420p -c:a aac -b:a 192k -ar 48000 -ac 2 -movflags +faststart Vani-Doot-Demo.mp4
-```
-
-Use an equivalent renderer if FFmpeg is unavailable. Resolve missing fonts or subtitle-renderer support rather than exporting unreadable Indic text. Keep the original app footage unchanged; captions are a separate presentation layer.
-
-### Step F — Verify the exported file, not just the timeline
-
-Use the actual media metadata:
-
-```powershell
-ffprobe -v error -show_entries format=duration -of default=noprint_wrappers=1:nokey=1 .\Vani-Doot-Demo.mp4
-```
-
-Also check the streams and decode the full file:
-
-```powershell
-ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -of json .\Vani-Doot-Demo.mp4
-ffmpeg -v error -i .\Vani-Doot-Demo.mp4 -f null -
-```
-
-If these tools are unavailable, inspect the exported file in the editor/player. **Reject an export over 180 seconds**, missing an audio stream, or containing a clipped required answer.
-
-Listen to the Kannada and expired-answer sections, inspect every scene boundary and read the captions at 720p. A successful render command does not prove audible speech or legible text.
-
-At 135–150 words/minute, the VO script leaves room for app speech. If media runs longer than the budget, shorten optional narration and decorative transitions—not the required proof.
-
-### Step G — Deliver the actual files
-
-The final delivery must include:
-
-```text
-demo-output/
-  Vani-Doot-Demo.mp4   Finished, captioned video
-  subtitles.srt       Editable captions matching the final edit
-  thumbnail.png       1280×720 YouTube thumbnail
-  youtube-upload.txt  Title, description and actual chapter timestamps
-  validation.txt      Duration, codecs, dimensions, audio checks and known limitations
-```
-
-Keep raw footage, WAVs and rendering scripts in a separate working subfolder if useful. In `validation.txt`, state whether input was genuinely dictated or typed and whether app audio was captured directly or reassembled from that run.
-
-Return links or paths to the actual deliverables. Do not mark an absent file complete. YouTube upload remains a separate owner-approved step.
-
-## 7. Troubleshooting without falsifying the demo
-
-| Symptom | Action |
-| --- | --- |
-| No update for 47 after publication | Check same local process and no reset/restart. Redo the leader journey; do not substitute seed 12. |
-| Fields contain fallback warnings | Check key configuration and AI-failure toggle; verify a successful provider response. |
-| Number-word query is wrong | Repeat with a fluent speaker or use `ದಿಂಡಿ ೪೭ ಎಲ್ಲಿದೆ?`; caption "Kannada digits used in this take" and drop number-word claims. |
-| Unsupported text in a draft | Correct before publication, including translated notes; retain the review moment. |
-| Voice blocked | Wait for preparation, then press Play. Confirm recording captures the sound. |
-| Rate limit or wrong-PIN lockout | Reset only before a new full take. Resetting destroys published demo records. |
-| Page returns to Marathi after navigation | Choose the language explicitly; the app does not retain selections across pages. |
-| Clock shows only +30 after two clicks | Wait for each response before the next click. Confirm +60 before expiry lookup. |
-| Recorded speech differs from subtitles | Update subtitles to the actual output; never repair evidence by dubbing a different result. |
-
-## 8. Export and submission gate
-
-- [ ] Actual file duration is ≤180 seconds; preferred 165–175 seconds.
-- [ ] The core journey uses **new Dindi 47 data**, not only an already-seeded answer.
-- [ ] Review and confirmation are visible; the pre-publication lookup shows no confirmed update.
-- [ ] The full Kannada answer is audible, with correct English subtitles.
-- [ ] Expiry is explicitly simulated; the refusal and selected-area help point are audible.
-- [ ] Toilet correction and changed lookup are visible if that scene is retained.
-- [ ] Genuine Wispr dictation is shown, or typed input is disclosed and VO adjusted.
-- [ ] No keys, private notifications, account details or unapproved personal footage.
-- [ ] Sample data, local recording, open demo roles and unbuilt phone access are not disguised.
-- [ ] Final file plays at 720p with readable text and audible speech.
-- [ ] Owner approves upload; YouTube link works while signed out.
-- [ ] Final YouTube link replaces the placeholder in the README and closing slide; regenerate the pitch PDF.
-
-## 9. Upload copy
+## 7. YouTube text
 
 **Title:** `Vani-Doot | One leader's update, many pilgrims' spoken answers | Wari prototype`
 
-**Visibility:** Public or Unlisted, after owner approval.
+**Visibility:** Public or Unlisted, after approval.
 
-**Description template** — adjust the first sentence if input was typed:
+**Description** — adapt to what was actually recorded:
 
-```text
-Vani-Doot is a voice-first prototype for the Pandharpur Wari. A leader dictates a camp update with Wispr Flow, reviews Sarvam-assisted fields and publishes it. A pilgrim asks in Kannada and hears the confirmed information. The demo also shows toilet-report correction and an expired-update refusal.
+> Vani-Doot is a voice-first prototype for the Pandharpur Wari. A leader enters a Marathi camp update, reviews Sarvam-assisted fields and publishes it. A pilgrim asks in Kannada and hears the confirmed information. The demo also shows volunteer toilet reporting and an honest unknown-Dindi response.
+>
+> Typed input is shown in this recording; Wispr Flow dictation is supported.
+>
+> Original vision: phone-accessible voice assistance, including feature phones. Phone calls are not implemented in this submission. All people and records shown are sample data. The live site's in-memory state is best effort.
+>
+> Theme: Public infrastructure and civic services  
+> Website: https://vani-doot.netlify.app/  
+> Code: https://github.com/RK-001/vani-doot
+>
+> Informational assistance, not an emergency service. No field-impact or network-reliability claim.
 
-The original vision is phone-accessible voice assistance, including feature phones. Phone calls are not implemented in this submission. The web prototype is recorded locally with sample data; the live site's in-memory state is best effort.
-
-Theme: Public infrastructure and civic services
-Code: https://github.com/RK-001/vani-doot
-Web prototype: https://vani-doot.netlify.app
-
-0:00 A moving destination
-0:12 Leader: draft to publication
-0:55 Pilgrim: Kannada spoken answer
-1:33 Toilet-report correction
-2:00 Expiry and human help
-2:29 Vision and pilot plan
-
-Chapters reflect the target edit. Update them to the final video.
-Informational assistance, not an emergency service. No field-impact or network-reliability claim.
-```
-
-After upload: put the real link into the README's video row and the closing slide in [PITCH.md](PITCH.md). Export again using the README's **Pitch deck** command. Confirm there are no unfinished placeholders in the submitted PDF.
+If genuine dictation was recorded, update the description and remove the typed-input statement. Include chapter timestamps only after checking the final edit.
